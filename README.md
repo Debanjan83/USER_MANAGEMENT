@@ -1,6 +1,6 @@
 # 🛡️ RBAC User Management Dashboard — v2
 
-Full-stack **Role-Based Access Control** system with **Attendance tracking**, **Real-time Chat** (WebSocket), and **Task Management**.
+Full-stack **User Management Access Control** system with **Attendance tracking**, **Real-time Chat** (WebSocket), and **Task Management**.
 
 ---
 
